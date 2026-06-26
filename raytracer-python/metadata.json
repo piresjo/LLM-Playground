@@ -1,0 +1,36 @@
+{
+  "slug": "raytracer-python",
+  "title": "Raytracer Python",
+  "topic": "raytracer-python",
+  "created": "2026-06-26T04:57:26.481801Z",
+  "status": "verified",
+  "tags": [
+    "python",
+    "raytracing",
+    "graphics",
+    "linear-algebra"
+  ],
+  "parts": [
+    "part-01.md",
+    "part-02.md"
+  ],
+  "repo": "github.com/piresjo/LLM-Playground",
+  "repo_branch": "lathe-tutorials",
+  "tools": [
+    {
+      "name": "python",
+      "version": "3.14.6"
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.0"
+    }
+  ],
+  "sources": [
+    "https://raytracing.github.io/books/RayTracingInOneWeekend.html",
+    "https://numpy.org/doc/stable/release.html",
+    "https://en.wikipedia.org/wiki/Netpbm#File_formats"
+  ],
+  "voice": "plainspoken",
+  "model": "Claude Sonnet 4.6"
+}
